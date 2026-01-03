@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Myfirst application</string>
+   <string name="Login">Login</string>
+    <string name="Register">Sign Up</string>
+    <string name="Name">UserName</string>
+    <string name="email">Email</string>
+    <string name="Password">Password:</string>
+    <string name="confirm">Confirm password</string>
+    <string name="already">Already have account?</string>
+    <string name="newmember">Kindly make account first </string>
+    <string name="heading">Recover Password </string>
+    <string name="Rest">ResetPassword</string>
+ <string name="welcome">Welcome to \n Remind  Me  </string>
+ <string name="pra">Stay organized .Stay on time \n Never miss what matters </string>
+ <string name="start">Get Started</string>
+
+</resources>
